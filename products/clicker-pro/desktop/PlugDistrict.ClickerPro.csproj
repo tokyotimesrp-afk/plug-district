@@ -11,4 +11,7 @@
     <Product>Plug District Clicker Pro</Product>
     <Company>Plug District</Company>
   </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+  </ItemGroup>
 </Project>
